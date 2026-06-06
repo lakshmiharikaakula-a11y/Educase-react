@@ -1,0 +1,111 @@
+.account-settings {
+  max-width: 400px;
+  min-height: 100vh;
+  margin: 40px auto;
+  padding: 20px;
+  display:flex;
+  flex-direction: column;
+  justify-content:flex-start;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+.profile-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  padding:10px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+  box-shadow:0 4px 12px rgba(0, 0, 0, 0.1); ;
+}
+.profile-info {
+  display: flex;
+  flex-direction: column;
+}
+.profile-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+}
+.profile-email {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Description */
+.description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 25px;
+}
+/* Mobile (up to 480px) */
+@media (max-width: 480px) {
+  .account-settings {
+    max-width: 95%;
+    margin: 20px auto;
+    padding: 15px;
+  }
+  .profile-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .profile-pic {
+    margin-right: 0;
+    margin-bottom: 10px;
+    width: 70px;
+    height: 70px;
+  }
+  .profile-name {
+    font-size: 1.2rem;
+  }
+  .profile-email {
+    font-size: 0.9rem;
+  }
+  .description {
+    font-size: 0.9rem;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .account-settings {
+    max-width: 400px;
+    padding: 20px;
+  }
+  .profile-pic {
+    width: 90px;
+    height: 90px;
+  }
+  .profile-name {
+    font-size: 1.5rem;
+  }
+  .description {
+    font-size: 1rem;
+  }
+}
+@media (min-width: 769px) {
+  .account-settings {
+    max-width: 400px;
+  }
+  .profile-section {
+    margin-bottom: 30px;
+  }
+  .profile-pic {
+    width: 100px;
+    height: 100px;
+  }
+  .profile-name {
+    font-size: 1.6rem;
+  }
+  .description {
+    font-size: 1.05rem;
+  }
+}

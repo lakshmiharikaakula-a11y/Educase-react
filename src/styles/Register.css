@@ -1,0 +1,120 @@
+/* Container */
+.reg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  max-width: 420px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+/* Heading + description */
+.reg-container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+  text-align: center;
+}
+/* Form */
+.reg-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.reg-form label {
+  font-size: 14px;
+  color: #444;
+}
+.reg-form input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+.reg-form input:focus {
+  border-color: #6c63ff;
+}
+/* Radio group */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin: 10px 0 20px 0;
+}
+.radio-group label {
+  font-size: 14px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.radio-group input[type="radio"] {
+  accent-color: #6c63ff; /* purple accent */
+  cursor: pointer;
+}
+/* Register button */
+.btn.register {
+    width:100%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #6c63ff;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+.btn.register:hover {
+  background-color: #574fd6;
+}
+/* ---------------- RESPONSIVE ---------------- */
+/* Tablets */
+@media (max-width: 768px) {
+  .reg-container {
+    max-width: 50%;
+    padding: 15px;
+  }
+  .reg-container h2 {
+    font-size: 20px;
+  }
+  .reg-form input {
+    font-size: 13px;
+  }
+  .btn.register {
+    font-size: 15px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .reg-container {
+    max-width: 100%;
+    padding: 10px;
+    box-shadow: none;
+  }
+  .reg-container h2 {
+    font-size: 18px;
+  }
+  .reg-form input {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  .btn.register {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  /* Stack radio buttons vertically on small screens */
+  .radio-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

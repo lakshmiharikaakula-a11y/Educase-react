@@ -1,0 +1,172 @@
+/* ---------------- CONTAINER ---------------- */
+/* Main container: centered box with full height */
+.Home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;   /* header at top, nav at bottom */
+  align-items: center;
+  min-height: 100vh;                /* full viewport height */
+  max-width: 420px;                 /* fixed width like mobile mockup */
+  margin: 0 auto;                   /* center horizontally */
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* subtle shadow */
+  padding: 20px;
+}
+
+/* ---------------- HEADER ---------------- */
+.header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+  display: inline-flex;       /* align text + icon */
+  align-items: center;
+  gap: 10px;
+}
+
+.header h1 i {
+  color: #0078d7;             /* arrow accent */
+  font-size: 28px;
+}
+
+.header p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ---------------- BUTTONS ---------------- */
+.btns {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.btns .btn {
+  padding: 14px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #0078d7; /* Microsoft blue */
+  color: white;
+  transition: background-color 0.3s ease;
+  width: 250px;              /* fixed width for consistency */
+  text-align: center;
+}
+
+.btns .btn:hover {
+  background-color: #005a9e;
+}
+/* General button style */
+.btn {
+  padding: 14px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #0078d7; /* Microsoft blue */
+  color: white;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 250px;              /* consistent width */
+  text-align: center;
+}
+
+/* Hover effect */
+.btn:hover {
+  background-color: #005a9e;
+  transform: translateY(-2px); /* subtle lift */
+}
+
+/* Optional: different styles based on type prop */
+.btn .register {
+  background-color: #28a745; /* green for register */
+}
+
+.btn .register:hover {
+  background-color: #1e7e34;
+}
+
+.btn .login {
+  background-color: #17a2b8; /* teal for login */
+}
+
+.btn .login:hover {
+  background-color: #117a8b;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  border-top: 1px solid #ddd;
+  width: 100%;
+  background-color: #fff;
+}
+.nav-btn {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.nav-btn:hover {
+  background-color: #eee;
+}
+.navigation span {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+/* Tablets */
+@media (max-width: 768px) {
+  .Home-container {
+    max-width: 90%;   /* allow more width */
+    padding: 15px;
+  }
+  .header h1 {
+    font-size: 22px;
+  }
+  .header p {
+    font-size: 13px;
+    max-width: 100%;
+  }
+  .btns .btn {
+    max-width: 100%;
+    font-size: 15px;
+  }
+}
+/* Mobile phones */
+@media (max-width: 480px) {
+  .Home-container {
+    max-width: 100%;   /* full width on small screens */
+    padding: 10px;
+    box-shadow: none;  /* remove shadow for clean mobile look */
+  }
+  .header h1 {
+    font-size: 20px;
+  }
+  .header p {
+    font-size: 12px;
+  }
+  .btns .btn {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  .navigation span {
+    font-size: 12px;
+  }
+}
